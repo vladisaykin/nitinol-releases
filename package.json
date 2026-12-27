@@ -1,0 +1,17 @@
+{
+  "name": "nitinol-vault-validator",
+  "version": "0.27.0",
+  "private": true,
+  "type": "module",
+  "description": "Проверка структуры экспорта Nitinol",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "validate:vault": "node scripts/validate-vault.mjs"
+  },
+  "dependencies": {
+    "yauzl": "2.10.0",
+    "zod": "3.25.76"
+  }
+}
