@@ -96,9 +96,7 @@ function wrapValid(w) {
 }
 
 // null — keyfile отсутствует/повреждён/нет валидной password-обёртки; иначе {hasRecovery}.
-// recovery — optional (как WrappedKeySchema.optional() в app): отсутствует ЛИБО валидна. Present-
-// but-invalid → весь keyfile приложение отвергнет (KeyfileSchema.safeParse fail) → образ не открыть,
-// поэтому и валидатор считает keyfile повреждённым, а не «recovery просто нет».
+// Отсутствие recovery допустимо. При повреждении этого поля приложение отвергнет весь файл.
 function readKeyfileInfo(path) {
   try {
     const kf = JSON.parse(readFileSync(path, 'utf-8'))

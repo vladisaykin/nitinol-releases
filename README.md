@@ -23,7 +23,7 @@
 | --- | --- |
 | Windows 10 или 11, x64 | `Nitinol-Setup-….exe` |
 | macOS 12 и новее, Apple Silicon | `Nitinol-…-arm64.dmg` |
-| Debian и Ubuntu, x64 | `nitinol_…_amd64.deb` |
+| Debian 12+ и Ubuntu 23.04+, x64 с glibc 2.36 и новее | `nitinol_…_amd64.deb` |
 | Другие дистрибутивы Linux, x64 с glibc 2.36 и новее | `Nitinol-….AppImage` |
 
 Архивы **Source code** на GitHub содержат только файлы этого репозитория. Чтобы установить приложение, выберите один из четырёх файлов выше.
