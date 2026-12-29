@@ -15,6 +15,8 @@
 
 ![В заметке можно сравнить варианты в таблице и перейти к связанным задачам](assets/note.webp)
 
+<!-- nitinol:download -->
+
 ## Скачать Nitinol
 
 Выберите свою систему на [nitinol.app](https://nitinol.app/#download) или откройте раздел **Assets** в [последнем выпуске на GitHub](https://github.com/vladisaykin/nitinol-releases/releases/latest).
@@ -25,6 +27,8 @@
 | macOS 12 и новее, Apple Silicon | `Nitinol-…-arm64.dmg` |
 | Debian 12+ и Ubuntu 23.04+, x64 с glibc 2.36 и новее | `nitinol_…_amd64.deb` |
 | Другие дистрибутивы Linux, x64 с glibc 2.36 и новее | `Nitinol-….AppImage` |
+
+<!-- /nitinol:download -->
 
 Архивы **Source code** на GitHub содержат только файлы этого репозитория. Чтобы установить приложение, выберите один из четырёх файлов выше.
 
@@ -42,6 +46,10 @@
 | Linux | `sha256sum "имя-файла.deb"` |
 
 </details>
+
+<!-- nitinol:features -->
+
+<!-- /nitinol:features -->
 
 ## От заметки к задаче
 
