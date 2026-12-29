@@ -17,16 +17,18 @@
 
 <!-- nitinol:download -->
 
-## Скачать Nitinol
+## Скачать Nitinol 0.27.0
 
-Выберите свою систему на [nitinol.app](https://nitinol.app/#download) или откройте раздел **Assets** в [последнем выпуске на GitHub](https://github.com/vladisaykin/nitinol-releases/releases/latest).
+2026-12-14 · [Выпуск на GitHub](https://github.com/vladisaykin/nitinol-releases/releases/tag/v0.27.0) · [История версий](CHANGELOG.md)
 
-| Система | Какой файл выбрать |
+| Система | Установщик с nitinol.app |
 | --- | --- |
-| Windows 10 или 11, x64 | `Nitinol-Setup-….exe` |
-| macOS 12 и новее, Apple Silicon | `Nitinol-…-arm64.dmg` |
-| Debian 12+ и Ubuntu 23.04+, x64 с glibc 2.36 и новее | `nitinol_…_amd64.deb` |
-| Другие дистрибутивы Linux, x64 с glibc 2.36 и новее | `Nitinol-….AppImage` |
+| Windows 10/11 x64 | [`Nitinol-Setup-0.27.0.exe`](https://nitinol.app/updates/Nitinol-Setup-0.27.0.exe) |
+| macOS 12+ · Apple Silicon (arm64) | [`Nitinol-0.27.0-arm64.dmg`](https://nitinol.app/updates/Nitinol-0.27.0-arm64.dmg) |
+| Linux x64 · glibc 2.36+ (Debian 12+, Ubuntu 23.04+) | [`nitinol_0.27.0_amd64.deb`](https://nitinol.app/updates/nitinol_0.27.0_amd64.deb) |
+| Linux x64 · glibc 2.36+ (Debian 12+, Ubuntu 23.04+) | [`Nitinol-0.27.0.AppImage`](https://nitinol.app/updates/Nitinol-0.27.0.AppImage) |
+
+Для Debian и Ubuntu выберите `.deb`. Для других дистрибутивов Linux используйте `.AppImage`.
 
 <!-- /nitinol:download -->
 
@@ -48,6 +50,14 @@
 </details>
 
 <!-- nitinol:features -->
+
+## Возможности
+
+Заметки, задачи и календарь в одном окне. Без аккаунта и плагинов.
+
+- **Быстрая запись.** Запиши звонок поверх любого окна. Ctrl+Shift+Space или ⌘+Shift+Space.
+- **Схемы и связи.** В Excalidraw — маршрут заказа. На графе — связи записей.
+- **Для ИТ-специалистов.** Редактор проверяет и форматирует JSON и XML, сравнивает версии nginx.conf.
 
 <!-- /nitinol:features -->
 

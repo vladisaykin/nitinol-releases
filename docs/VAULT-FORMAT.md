@@ -38,26 +38,31 @@ node .\scripts\validate-vault.mjs ".\экспорт.zip"
 
 <!-- nitinol:format -->
 
-## Переносимый архив версии 1
+## Переносимый архив
 
-В поле `scope` значение `full` означает экспорт хранилища, `project` означает экспорт одного проекта. Ниже показана типичная структура. Пустые и необязательные каталоги могут отсутствовать.
+Версии, которые поддерживает валидатор, не зависят от номера приложения.
+
+- Переносимый архив (`nitinol-vault`) — 1.
+- Образ хранилища (`nitinol-vault-image`) — 1.
+
+В поле `scope` значение `full` означает экспорт хранилища, `project` — экспорт одного проекта. Вложения одного проекта лежат внутри его каталога. Пустые и необязательные каталоги могут отсутствовать.
 
 ```text
-manifest.json
-projects/<projectId>/
-    project.json
-    items.json
-    item-folders.json
-    attachments/<itemId>/<file>    только при экспорте проекта
-_archive/<projectId>/              такая же структура
-attachments/<itemId>/<file>        при полном экспорте
-project-folders.json
-settings.json
-llm.md
-nitinol-cache.db
+vault.zip
+├─ manifest.json
+├─ projects/<projectId>/
+│   ├─ project.json
+│   ├─ items.json
+│   ├─ item-folders.json
+│   └─ attachments/<itemId>/<file>
+├─ _archive/<projectId>/…
+├─ attachments/<itemId>/<file>
+├─ project-folders.json
+├─ settings.json
+└─ llm.md
 ```
 
-В полном экспорте могут присутствовать настройки, промпт ассистента и копия базы. Для чтения JSON база не нужна. При переносе из JSON в Nitinol настройки устройства, история версий и чаты не переносятся.
+В полном экспорте могут присутствовать настройки, промпт ассистента и копия базы (`nitinol-cache.db`). Для чтения JSON база не нужна. При переносе из JSON в Nitinol настройки устройства, история версий и чаты не переносятся.
 
 ### Пример manifest.json
 
@@ -66,13 +71,13 @@ nitinol-cache.db
   "format": "nitinol-vault",
   "version": 1,
   "app": "nitinol",
-  "createdAt": "2026-12-14T10:00:00.000Z",
-  "scope": "project",
-  "counts": { "projects": 1, "items": 1 }
+  "createdAt": "2026-06-23T10:00:00.000Z",
+  "scope": "full",
+  "counts": { "projects": 3, "items": 142 }
 }
 ```
 
-[Схема манифеста в формате JSON Schema Draft 7](manifest.schema.json) описывает структуру файла. Поддерживаемая валидатором версия формата — 1. Она не зависит от номера выпуска приложения.
+[Схема манифеста в формате JSON Schema Draft 7](manifest.schema.json) описывает структуру файла.
 
 <!-- /nitinol:format -->
 
